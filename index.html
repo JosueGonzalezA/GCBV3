@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>GCB - Biblioteca de Rutinas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=exercise" />
+</head>
+<body>
+    <!--Borrar cache-->
+    <script>
+        if(!sessionStorage.r){sessionStorage.r=1;location.href=location.href.split('?')[0]+'?v='+Date.now()}
+    </script>
+
+
+    <!-- HEADER SUPERIOR -->
+    <header class="header">
+        <!-- CAMBIAR LOGO AQUÍ: reemplaza src="logo.png" con tu imagen -->
+        <div class="logo-contenedor">
+            <img src="logo.png" alt="GCB Logo" class="logo">
+        </div>
+        <h1 class="titulo-principal">GCB</h1>
+        <div class="iconos-header">
+            <!-- Iconos opcionales futuros -->
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenedor-principal">
+        <!-- SECCIÓN BIBLIOTECA DE RUTINAS -->
+        <section class="seccion-biblioteca" id="rutinas-lista">
+            <div class="contenido-biblioteca">
+                <h2 class="titulo-biblioteca">Biblioteca de Rutinas</h2>
+                <p class="descripcion-biblioteca">Selecciona tu rutina por mes</p>
+            </div>
+
+            <!-- LISTA DE RUTINAS - CAMBIAR RUTINAS AQUÍ -->
+            <div class="grid-rutinas">
+                <!-- Cmbiar data-rutina aqui y en js id-->
+                <!-- Rutina Mes 1 -->
+                <article class="tarjeta-rutina" data-rutina="mes1">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 1</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: sdfgsfs </span>
+                            <span class="info-item">Nivel: gsdf </span>
+                            <span class="info-item"> días/semana</span><!--Dias de entrenamiento por semanas-->
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+
+                <!-- Rutina Mes 2 -->
+                <article class="tarjeta-rutina" data-rutina="mes2">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 2</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: </span>
+                            <span class="info-item">Nivel: </span>
+                            <span class="info-item"> días/semana</span>
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+
+                <!-- Rutina Mes 3 -->
+                <article class="tarjeta-rutina" data-rutina="mes3">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 3</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: </span>
+                            <span class="info-item">Nivel: </span>
+                            <span class="info-item"> días/semana</span>
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+
+                <!-- Rutina Mes 4 -->
+                <article class="tarjeta-rutina" data-rutina="mes4">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 4</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: </span>
+                            <span class="info-item">Nivel: </span>
+                            <span class="info-item"> días/semana</span>
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+
+                <!-- Rutina Mes 5 -->
+                <article class="tarjeta-rutina" data-rutina="mes5">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 5</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: </span>
+                            <span class="info-item">Nivel: </span>
+                            <span class="info-item"> días/semana</span>
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+
+                <!-- Rutina Mes 6 -->
+                <article class="tarjeta-rutina" data-rutina="mes6">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 6</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: </span>
+                            <span class="info-item">Nivel: </span>
+                            <span class="info-item"> días/semana</span>
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+
+                <!-- Rutina Mes 7 -->
+                <article class="tarjeta-rutina" data-rutina="mes7">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 7</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: </span>
+                            <span class="info-item">Nivel: </span>
+                            <span class="info-item"> días/semana</span>
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+
+                <!-- Rutina Mes 8 -->
+                <article class="tarjeta-rutina" data-rutina="mes8">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 8</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: </span>
+                            <span class="info-item">Nivel: </span>
+                            <span class="info-item">días/semana</span>
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+
+                <!-- Rutina Mes 9 -->
+                <article class="tarjeta-rutina" data-rutina="mes9">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 9</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: </span>
+                            <span class="info-item">Nivel: </span>
+                            <span class="info-item"> días/semana</span>
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+
+                <!-- Rutina Mes 10 -->
+                <article class="tarjeta-rutina" data-rutina="mes10">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 10</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: </span>
+                            <span class="info-item">Nivel: </span>
+                            <span class="info-item"> días/semana</span>
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+
+                <!-- Rutina Mes 11 -->
+                <article class="tarjeta-rutina" data-rutina="mes11">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 11</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: </span>
+                            <span class="info-item">Nivel: </span>
+                            <span class="info-item"> días/semana</span>
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+
+                <!-- Rutina Mes 12 -->
+                <article class="tarjeta-rutina" data-rutina="mes12">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 12</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: </span>
+                            <span class="info-item">Nivel: </span>
+                            <span class="info-item">días/semana</span>
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+                
+                    <article class="tarjeta-rutina" data-rutina="mes13">
+                    <div class="contenido-tarjeta">
+                        <h3 class="nombre-rutina">Rutina Mes 13</h3>
+                        <div class="info-rutina">
+                            <span class="info-item">Objetivo: </span>
+                            <span class="info-item">Nivel: </span>
+                            <span class="info-item"> días/semana</span>
+                        </div>
+                        <button class="boton-ver-rutina">Ver rutina</button>
+                    </div>
+                </article>
+
+
+            </div>
+        </section>
+         <!-- VISTA DETALLE RUTINA - NUEVA SECCIÓN -->
+    <section class="vista-detalle oculto" id="vista-detalle">
+        <div class="contenedor-detalle">
+            <div class="header-detalle">
+                <button class="boton-volver" id="botonVolver">
+                    <svg width="20" height="20" viewBox="0 0 34 24" fill="none">
+                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Volver
+                </button>
+            </div>
+            <div class="contenido-rutina" id="contenido-rutina">
+                <!-- Contenido se carga dinámicamente -->
+            </div>
+        </div>
+    </section>
+</main>
+
+    <!-- MODAL DE RUTINA DETALLADA - CAMBIAR EJERCICIOS AQUÍ -->
+    <!--<div class="modal-rutina oculto" id="modalRutina"> 
+        
+        <div class="contenido-modal">
+            <div class="header-modal">
+                <button class="boton-cerrar" id="cerrarModal">×</button>
+                <h2 class="titulo-modal" id="tituloModal">Rutina</h2>
+            </div>
+            
+           -- DÍAS DE ENTRENAMIENTO - MODIFICAR EN JS--
+            <div class="dias-entrenamiento" id="diasEntrenamiento">
+              -- Los días se cargan dinámicamente  --
+            </div>
+        </div>
+    </div> -->  
+
+    <!-- MODAL DETALLES EJERCICIO - INTEGRADO GCB -->
+<div class="modal-ejercicio" id="modalEjercicio">
+    <div class="overlay-modal"></div>
+    <div class="contenido-modal-ejercicio">
+        <!-- Header Modal -->
+        <div class="header-modal-ejercicio">
+            <button class="boton-cerrar-modal" id="cerrarEjercicioModal">×</button>
+            <h3 class="titulo-ejercicio-modal" id="tituloEjercicio">Detalles</h3>
+        </div>
+        
+        <!-- Contenido Ejercicio -->
+        <div class="contenido-ejercicio-modal" id="contenidoEjercicioModal">
+            <!-- Se carga dinámicamente -->
+        </div>
+    </div>
+</div>
+
+    <!-- BARRA INFERIOR  -->
+    <nav class="barra-inferior">
+        <div class="contenedor-barra">
+        <span class="material-symbols-outlined">exercise</span>
+        </div>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
